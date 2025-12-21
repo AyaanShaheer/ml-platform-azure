@@ -1,14 +1,15 @@
-# Cloud-Native ML Platform on Azure AKS
+# Cloud-Native ML Platform (Azure-style)
 
-Production-grade ML platform built with:
-- Python
-- FastAPI
-- MLflow
-- Docker
-- Kubernetes (AKS)
-- Terraform
-- GitHub Actions
+## Implemented Phases
+✅ Phase 1 – Reproducible Training Pipeline  
+✅ Phase 2 – MLflow Tracking & Artifact Store  
+✅ Phase 3 – FastAPI Inference Service  
+✅ Phase 4 – Dockerized Inference  
+✅ Phase 5 – Kubernetes Deployment (kind / AKS-style)  
+✅ Phase 6 – Observability (Prometheus metrics)
 
-## Status
-- [x] Phase 0: Environment & Repo Setup
-- [ ] Phase 1: Model Training Pipeline
+## Upcoming
+⬜ Phase 7 – Autoscaling & Advanced K8s
+⬜ Phase 8 – CI/CD
+⬜ Phase 9 – Azure AKS Deployment
+
