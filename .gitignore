@@ -1,9 +1,34 @@
+# Python
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+*.egg-info/
 .env
-data/
-models/
+.venv
+
+# Poetry
+.cache/
+.poetry/
+
+# ML artifacts
+models/*.joblib
+models/*.pkl
+models/*.h5
+models/*.onnx
+models/*.pt
+models/*.pth
+
+# MLflow
 mlruns/
-.terraform/
-*.tfstate*
-.vscode/
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+
+# Kubernetes temp
+*.swp
+

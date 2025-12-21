@@ -1,0 +1,35 @@
+dataset:
+  name: wine_quality_red
+  url: https://archive.ics.uci.edu/ml/machine-learning-databases/wine-quality/winequality-red.csv
+  separator: ";"
+
+paths:
+  raw: data/raw/winequality-red.csv
+  processed_dir: data/processed
+  train: data/processed/train.csv
+  test: data/processed/test.csv
+
+split:
+  test_size: 0.2
+  random_state: 42
+  stratify: true
+
+validation:
+  min_rows: 1000
+  max_missing_ratio: 0.05
+  target_column: quality
+
+  expected_columns:
+    - fixed acidity
+    - volatile acidity
+    - citric acid
+    - residual sugar
+    - chlorides
+    - free sulfur dioxide
+    - total sulfur dioxide
+    - density
+    - pH
+    - sulphates
+    - alcohol
+    - quality
+

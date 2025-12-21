@@ -1,0 +1,36 @@
+{
+  "model_type": "random_forest_classifier",
+  "model_name": "wine_quality_model",
+  "version": "v1",
+  "trained_at": "2025-12-20T17:54:34.270041",
+  "metrics": {
+    "accuracy": 0.65,
+    "f1_weighted": 0.6280866856129673
+  },
+  "features": [
+    "fixed acidity",
+    "volatile acidity",
+    "citric acid",
+    "residual sugar",
+    "chlorides",
+    "free sulfur dioxide",
+    "total sulfur dioxide",
+    "density",
+    "pH",
+    "sulphates",
+    "alcohol",
+    "total_acidity",
+    "sulfur_dioxide_ratio",
+    "acidity_to_ph_ratio"
+  ],
+  "hyperparameters": {
+    "n_estimators": 200,
+    "max_depth": 15,
+    "min_samples_split": 10,
+    "min_samples_leaf": 4,
+    "max_features": "sqrt",
+    "random_state": 42,
+    "n_jobs": -1
+  },
+  "model_path": "models/wine_quality_rf_v1.joblib"
+}

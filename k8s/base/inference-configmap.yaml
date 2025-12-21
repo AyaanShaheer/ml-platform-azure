@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: inference-config
+  namespace: ml-platform
+data:
+  INFERENCE_MODEL_SOURCE: "local"
+  INFERENCE_MODEL_PATH: "/app/models/wine_quality_rf_v1.joblib"
+  INFERENCE_SCALER_PATH: "/app/models/scaler.joblib"
+  INFERENCE_METADATA_PATH: "/app/models/metadata.json"
+  API_ROOT_PATH: "/api/v1"
+

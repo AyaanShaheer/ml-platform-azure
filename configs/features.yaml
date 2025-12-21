@@ -1,0 +1,13 @@
+# Feature engineering configuration
+# All expressions use backticks to support column names with spaces
+
+derived_features:
+  - name: total_acidity
+    expression: "`fixed acidity` + `volatile acidity` + `citric acid`"
+
+  - name: sulfur_dioxide_ratio
+    expression: "`free sulfur dioxide` / `total sulfur dioxide`"
+
+  - name: acidity_to_ph_ratio
+    expression: "(`fixed acidity` + `volatile acidity` + `citric acid`) / pH"
+

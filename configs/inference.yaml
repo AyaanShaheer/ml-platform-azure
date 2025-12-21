@@ -1,0 +1,23 @@
+inference:
+  # Source of model artifacts
+  # local → load from disk (Phase 3)
+  # mlflow → load from MLflow registry (Phase 4+)
+  model_source: local
+
+  local:
+    model_path: models/wine_quality_rf_v1.joblib
+    scaler_path: models/scaler.joblib
+    metadata_path: models/metadata.json
+
+  mlflow:
+    tracking_uri: http://localhost:5000
+    model_uri: runs:/REPLACE_WITH_RUN_ID/model
+
+  api:
+    host: 0.0.0.0
+    port: 8000
+    root_path: /api/v1
+
+  runtime:
+    eager_load: true
+
